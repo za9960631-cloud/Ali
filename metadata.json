@@ -1,0 +1,6 @@
+{
+  "name": "Rahbar",
+  "description": "Urdu conversational AI assistant for Android device control, messaging with confirmation, app launching, and verified GitHub Release APK fetching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
